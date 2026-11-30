@@ -13,13 +13,14 @@
 
 
 % Default biblatex style used for the publication list is APA6. If you wish to use a different style or pass other options to biblatex you can change them here. 
-\PassOptionsToPackage{style=ieee,sorting=none ,uniquename=init,defernumbers=true,maxnames=50}{biblatex}
+\PassOptionsToPackage{style=ieee,sorting=none,giveninits=false,defernumbers=true,maxnames=50}{biblatex}
 
 % Most commands and style definitions are in settings.sty.
 \usepackage{settings}
 
 % If you need to further customise your biblatex setup e.g. with \DeclareFieldFormat etc please add them here AFTER loading settings.sty. For example, to remove the default "[Online] Available:" prefix before URLs when using the IEEE style:
 \DefineBibliographyStrings{english}{url={\textsc{url}}}
+\DefineBibliographyExtras{english}{\stdpunctuation}
 
 %% Only needed if you want a Publication List
 \addbibresource{own-bib.bib}
